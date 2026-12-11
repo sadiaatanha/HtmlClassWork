@@ -36,7 +36,7 @@ HtmlClassWork/
 ```
 
 ## Author
-**Sadia Atanha**
+**Sadia Tanha**
 
 ## GitHub Repository
 https://github.com/sadiaatanha/HtmlClassWork.git
